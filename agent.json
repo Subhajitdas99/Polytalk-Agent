@@ -1,0 +1,14 @@
+{
+  "name": "PolyTalk Agent",
+  "description": "AI-powered multilingual translation agent",
+  "base_url": "https://nongilled-scribblingly-elizbeth.ngrok-free.dev",
+  "endpoint": "/translate",
+  "method": "POST",
+  "input_schema": {
+    "text": "string",
+    "target_language": "string"
+  },
+  "output_schema": {
+    "translated": "string"
+  }
+}
