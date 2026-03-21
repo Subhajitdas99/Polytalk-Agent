@@ -1,14 +1,18 @@
 {
-  "name": "PolyTalk Agent",
-  "description": "AI-powered multilingual translation agent",
-  "base_url": "https://nongilled-scribblingly-elizbeth.ngrok-free.dev",
+  "name": "PolyTalk AI",
+  "description": "Smart AI-powered multilingual translation agent with auto language detection and LLM-based translation",
+  "base_url": "https://polytalk-agent.onrender.com",
   "endpoint": "/translate",
   "method": "POST",
   "input_schema": {
     "text": "string",
-    "target_language": "string"
+    "target_language": "string (optional)"
   },
   "output_schema": {
-    "translated": "string"
+    "original": "string",
+    "detected_language": "string",
+    "translated": "string",
+    "target_language": "string",
+    "status": "string"
   }
 }
